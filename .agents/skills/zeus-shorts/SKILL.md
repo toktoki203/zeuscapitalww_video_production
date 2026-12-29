@@ -40,3 +40,7 @@ Chạy python test_studio.py, tạo preview, kiểm tra trên khung dọc thu nh
 Khi mô tả nói về thắng nhiều vẫn lỗ, tự soạn một bản JSON dựa trên v2/example.json, giữ ví dụ +1/−5 nếu brief không cho số. Chọn cảnh theo câu hỏi, bỏ clock/calendar khi thời gian không quan trọng. Với tỷ lệ khác, tính lại tiêu đề và lời. Nếu dữ liệu vượt giới hạn mẫu, sửa cả thang đo, cách so sánh và test trước khi chạy. Đừng thay số người dùng bằng ví dụ. Với các mô tả khác, dùng pipeline nến hiện có hoặc viết thêm cảnh phù hợp.
 
 Xem v2/README.md và v2/timeline.md. Tạo thư mục riêng, lấy bản đọc từng câu, chọn nhạc đủ dài, chạy produce.py. So khớp guide.md với cú nhấn trong lời, nghe MP4 và kiểm tra cả ba stem. Ghi rõ giọng thay thế và giới hạn khi chưa có asset được duyệt.
+
+## V2.1 · Lịch, quyết định và nhân vật
+
+Chạy python v2/route.py "mô tả" trước khi viết. Dùng kết quả làm gợi ý, soạn lời và dữ liệu riêng cho tập. Không lấy số trong video mẫu làm bằng chứng. Với bài theo thứ, kiểm tra ngày giao dịch, cỡ mẫu, phiên và phản ví dụ. Với bài tâm lý giữ nguyên chart lúc cập nhật tài khoản, tách lãi lỗ chưa chốt và đã chốt. Chỉ thêm Zeus khi có vùng riêng. Đọc quy ước actors và kiểm tra PNG trong v2/README.md.

@@ -11,7 +11,16 @@ def stamp(t):
  ms=round(1000*t);return f'00:{ms//60000:02}:{ms//1000%60:02},{ms%1000:03}'
 def validate(d):
  # The current comparison draws five identical wins against one loss.
+ for fx in d.get('actors',{}):
+  if fx not in ('chart','risk','compare','end'):raise ValueError('No safe actor slot for '+fx)
+ if any(scene[0]=='week' for scene in d['scenes']) and not (d.get('days') and set(d['days'])<=set(range(2,7))):raise ValueError('Weekdays')
+ if not d['scenes'] or any(not title.strip() or not line.strip() for fx,title,line in d['scenes']):raise ValueError('Empty scene')
+ kinds={s[0] for s in d['scenes']}
+ if not kinds<=set('score week ledger calendar clock chart risk compare columns equity formula end'.split()):raise ValueError('Unknown scene')
  trades=d['trades']
+ if kinds<={'ledger','week','end'} and ('end' not in kinds or d.get('actors',{}).get('end')):
+  if not 1<=len(trades)<=10 or any(type(x)!=int or abs(x)>999 for x in trades):raise ValueError('Expected 1-10 integer results')
+  return
  if len(trades)!=10 or set(trades)!={1,-5}:raise ValueError('Expected 10 trades, both +1 and -5')
  if len(d['months'])!=10 or d['months']!=sorted(set(d['months'])) or not set(d['months'])<=set(range(1,13)):raise ValueError('Months')
  a,b=d['hours']
@@ -22,7 +31,6 @@ def validate(d):
  if bars[-1][3]!=entry+1 or loss[-1][2]!=entry-5:raise ValueError('P&L mismatch')
  for o,h,l,c in bars+loss:
   if not entry-5<=l<=min(o,c)<=max(o,c)<=h<=entry+3:raise ValueError('OHLC or range')
- if not d['scenes'] or any(not title.strip() or not line.strip() for fx,title,line in d['scenes']):raise ValueError('Empty scene')
 def build(src,out,music):
  d=json.loads(src.read_text(encoding="utf-8"));validate(d);takes=[];srt=[];time=0;scenes=[];events=[]
  for i,(fx,title,line) in enumerate(d['scenes']):
@@ -48,7 +56,7 @@ def build(src,out,music):
    row.append(dict(text=w,time=at))
   rows.append(row);finish(dur)
   end=time+length/SR
-  cues={'score':[(.04,'pop'),(.43,'hit')],'clock':[(.13,'sweep'),(.8,'tick')],'calendar':[(x*.075,'tick') for x in range(0,10,3)],'chart':[(.12,'tick'),(.68,'chime')],'risk':[(.27,'sweep'),(.68,'hit')],'compare':[(0,'hit'),(.29,'pop'),(.77,'tick')],'columns':[(0,'pop'),(.49,'hit')],'equity':[(.035,'sweep'),(.755,'hit')],'formula':[(0,'tick'),(.32,'tick')],'end':[(0,'chime')]}
+  cues={'week':[(.33,'tick'),(.75,'chime')],'ledger':[(0,'tick'),(.75,'hit')],'score':[(.04,'pop'),(.43,'hit')],'clock':[(.13,'sweep'),(.8,'tick')],'calendar':[(x*.075,'tick') for x in range(0,10,3)],'chart':[(.12,'tick'),(.68,'chime')],'risk':[(.27,'sweep'),(.68,'hit')],'compare':[(0,'hit'),(.29,'pop'),(.77,'tick')],'columns':[(0,'pop'),(.49,'hit')],'equity':[(.035,'sweep'),(.755,'hit')],'formula':[(0,'tick'),(.32,'tick')],'end':[(0,'chime')]}
   for offset,sound in cues[fx]:events.append([round((time+(end-time)*offset)*30),sound])
   scenes.append(dict(fx=fx,title=title,line=line,start=time,end=end,captions=captions));time=end
  d.update(scenes=scenes,duration=round(time*30)/30,events=events)

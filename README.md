@@ -1,5 +1,8 @@
 # ZeusCapitalww · Shorts Studio
 
+## V2.1 · Zeus và hai cách kể mới
+
+Chạy `python v2/route.py "Vì sao càng gỡ lỗ càng mất nhiều?"` để gợi ý cảnh và vai Zeus. [Hướng dẫn, mốc tham chiếu và cách nạp PNG](v2/README.md#v21).
 ## V2 · Dựng video có tiếng
 
 [Xem cách dựng](v2/README.md) và [timeline 46,5 giây](v2/timeline.md). Ví dụ thắng 8 trên 10 lệnh vẫn lỗ dùng 10 cảnh, giọng theo từng câu, nhạc tự hạ dưới lời và SFX theo frame. Tệp âm thanh riêng nằm trong gói bàn giao.

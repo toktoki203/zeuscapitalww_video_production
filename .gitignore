@@ -12,3 +12,6 @@ speech/
 *.dat
 *.mp3
 *.zip
+private/
+assets/
+*.jpg

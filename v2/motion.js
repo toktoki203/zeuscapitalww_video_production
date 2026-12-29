@@ -21,7 +21,11 @@ function draw(t){
  g.save();g.translate(0,18*(1-p));txt(s.title,74,316,63,W,'left',873);
  g.restore();
  const X=509,Y=865;
- if(s.fx==='score'){
+ const role=P.actors?.[s.fx];
+ if(s.fx==='week')week(u,P.days);
+ else if(s.fx==='ledger')ledger(u,vals);
+ else if(s.fx==='end'&&role)recap(dt,win,loss);
+ else if(s.fx==='score'){
   const k=Math.min(n,Math.floor(u*1.9*n)+1);
   txt(plus.length+' / '+n,X,665,216,U,'center');txt('LỆNH THẮNG',X,745,39,M,'center');
   vals.forEach((v,j)=>{const x=88+j*840/n;box(x,860,740/n,148,j<k?(v>0?U:R):A,14);if(j<k)txt(v>0?'✓':'×',x+370/n,959,48,'#08151a','center')});
@@ -58,7 +62,8 @@ function draw(t){
   txt('−'+b,X,690,70,'#1b1016','center');
   txt('LỆNH THẮNG BÙ LẠI',80,890,39,U);
   for(let j=0;j<b/a;j++){let w=844/(b/a),v=ease((u-.29)*10-j);box(80+j*w,941,w-9,132*v,U,14);if(v>.8)txt('+'+a,75+(j+.5)*w,1027,50,'#091818','center')}
-  if(u>.77)txt('VỀ HÒA VỐN',X,1265,60,G,'center')
+  if(role)presenter(role,dt-.29*(s.end-s.start),241,1400,282);
+  if(u>.77)txt('VỀ HÒA VỐN',role?661:X,1265,57,G,'center')
  }else if(s.fx==='columns'){
   const k=clamp(u*1.12),z=836;
   chip(80,396,385,plus.length+' THẮNG    '+sign(win),U);
@@ -83,6 +88,7 @@ function draw(t){
    g.globalAlpha=end?1:ease((u-.32*j)*5);box(76,492+j*221,858,193,A,25);txt(title,113,603+j*221,38,M);txt(sign(v),888,625+j*221,94,c,'right');g.globalAlpha=1}
   if(end||u>.65){txt(win+' − '+Math.abs(loss)+' = '+net,X,1137,99,G,'center');txt('TỔNG LÃI LỖ TRƯỚC PHÍ',X,1224,35,M,'center')}
  }
+ if(role&&['risk','chart'].includes(s.fx)&&u>.57)presenter(role,dt-.57*(s.end-s.start),202,1410,188);
  const cap=s.captions.find(v=>dt<v.end)||s.captions.at(-1);
  cap.lines.forEach((row,j)=>{let width=0;g.font='bold 46px "DejaVu Sans",Arial,sans-serif';for(const w of row)width+=g.measureText(w.text+' ').width;
  let x=X-width/2;for(const w of row){txt(w.text,x,1495+j*64,46,dt>=w.time?W:'#829498');x+=g.measureText(w.text+' ').width}});
