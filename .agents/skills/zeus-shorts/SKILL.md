@@ -34,3 +34,9 @@ Mỗi beat có start/end tính bằng giây, count là số nến đã biết, b
 Tạo voice.txt trước, đọc thử các thuật ngữ. Ưu tiên Vbee nếu khả dụng. Lấy mốc thật của từng câu và từ nhấn. Cập nhật anchor trong JSON, dùng --timings để căn lại. Phụ đề tô sáng theo tỉ lệ từ chỉ là ước tính. Nếu cần karaoke chính xác, thay bằng WordBoundary thực. guide.md chỉ dẫn SFX. Đặt tick lúc hiện nến, draw khi quét vùng, click khi khoanh, hạ nhạc dưới lời, để câu kết thoáng. Không mặc định mọi cue đều cần âm thanh. Tự phối audio được cấp phép trước khi truyền --audio. Khi thiếu voice, ghi rõ preview không tiếng.
 
 Chạy python test_studio.py, tạo preview, kiểm tra trên khung dọc thu nhỏ và khi tắt tiếng. Đối chiếu OHLC, nội dung nhãn, trục thời gian, số liệu và nguồn. Xem frame trước/trong/sau điểm nhấn, tránh che giá và giao diện TikTok. Dùng ffprobe kiểm tra stream, fps và độ dài. Nghe bản xuất khi có âm thanh. Bàn giao MP4 nếu đã render, plan, guide, SRT, lời, caption ngắn và các giới hạn. Chờ duyệt trước khi đăng.
+
+## V2 · Từ mô tả đến video có tiếng
+
+Khi mô tả nói về thắng nhiều vẫn lỗ, tự soạn một bản JSON dựa trên v2/example.json, giữ ví dụ +1/−5 nếu brief không cho số. Chọn cảnh theo câu hỏi, bỏ clock/calendar khi thời gian không quan trọng. Với tỷ lệ khác, tính lại tiêu đề và lời. Nếu dữ liệu vượt giới hạn mẫu, sửa cả thang đo, cách so sánh và test trước khi chạy. Đừng thay số người dùng bằng ví dụ. Với các mô tả khác, dùng pipeline nến hiện có hoặc viết thêm cảnh phù hợp.
+
+Xem v2/README.md và v2/timeline.md. Tạo thư mục riêng, lấy bản đọc từng câu, chọn nhạc đủ dài, chạy produce.py. So khớp guide.md với cú nhấn trong lời, nghe MP4 và kiểm tra cả ba stem. Ghi rõ giọng thay thế và giới hạn khi chưa có asset được duyệt.

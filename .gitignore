@@ -6,3 +6,9 @@ upload/
 *.mp4
 *.wav
 .env*
+runs/
+track/
+speech/
+*.dat
+*.mp3
+*.zip

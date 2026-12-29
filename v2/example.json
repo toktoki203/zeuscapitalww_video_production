@@ -1,0 +1,171 @@
+{
+  "title": "Thắng 8 trên 10 lệnh vẫn lỗ?",
+  "trades": [
+    1,
+    1,
+    1,
+    1,
+    -5,
+    1,
+    1,
+    1,
+    1,
+    -5
+  ],
+  "hours": [
+    7,
+    10
+  ],
+  "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "bars": [
+    [
+      100,
+      102,
+      99,
+      101
+    ],
+    [
+      101,
+      104,
+      100,
+      103
+    ],
+    [
+      103,
+      104,
+      101,
+      102
+    ],
+    [
+      102,
+      105,
+      101,
+      104
+    ],
+    [
+      104,
+      106,
+      103,
+      105
+    ]
+  ],
+  "scenes": [
+    [
+      "score",
+      "Thắng 8 trên 10 lệnh",
+      "Thắng tám trên mười lệnh, mà tài khoản vẫn âm. Vì sao vậy?"
+    ],
+    [
+      "clock",
+      "Cùng một khung giờ",
+      "Giả sử bạn chỉ theo dõi vàng từ bảy đến mười giờ sáng, giờ Việt Nam."
+    ],
+    [
+      "calendar",
+      "Mỗi tháng một lệnh",
+      "Từ tháng một đến tháng mười, mỗi tháng bạn ghi lại đúng một lệnh."
+    ],
+    [
+      "chart",
+      "Một lệnh thắng",
+      "Nhìn lệnh đầu tiên. Bạn mua ở một trăm linh bốn, rồi chốt ở một trăm linh năm."
+    ],
+    [
+      "risk",
+      "Khi giá đi ngược",
+      "Nhưng ở một lệnh khác, cũng mua tại đó, giá lại rơi xuống chín mươi chín."
+    ],
+    [
+      "compare",
+      "Một lần lỗ bằng mấy lần lời?",
+      "Cùng khối lượng, một lần lỗ như vậy xóa sạch năm lần lời."
+    ],
+    [
+      "columns",
+      "Cộng riêng từng nhóm",
+      "Tám lệnh thắng cộng được tám đơn vị. Hai lệnh thua lấy đi mười đơn vị."
+    ],
+    [
+      "equity",
+      "Kết quả sau 10 lệnh",
+      "Nhìn đường lãi lỗ này. Đến lệnh cuối, bạn âm hai đơn vị, còn chưa tính phí."
+    ],
+    [
+      "formula",
+      "Đừng chỉ nhìn tỷ lệ thắng",
+      "Lần sau, hãy hỏi thêm. Trung bình mỗi lần thắng được bao nhiêu, và mỗi lần thua mất bao nhiêu?"
+    ],
+    [
+      "end",
+      "Nhìn cả lời lẫn lỗ",
+      "Ví dụ mô phỏng này chỉ dùng để học, không phải lời khuyên đầu tư."
+    ]
+  ],
+  "lossBars": [
+    [
+      100,
+      102,
+      99,
+      101
+    ],
+    [
+      101,
+      104,
+      100,
+      103
+    ],
+    [
+      103,
+      104,
+      101,
+      102
+    ],
+    [
+      102,
+      105,
+      101,
+      104
+    ],
+    [
+      104,
+      104.5,
+      102,
+      103
+    ],
+    [
+      103,
+      104,
+      101,
+      102
+    ],
+    [
+      102,
+      103,
+      100,
+      101
+    ],
+    [
+      101,
+      102,
+      99.5,
+      100
+    ],
+    [
+      100,
+      101,
+      99,
+      99
+    ]
+  ]
+}

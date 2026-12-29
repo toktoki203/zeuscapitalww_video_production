@@ -14,4 +14,4 @@
 | ~180–228s | Từ trình tự thao tác đến đo khoảng dừng và quy mô. | Giữ chart xuyên bước. Chỉ đổi phần đang được giải thích. |
 | ~260–308s | Ca bất lợi, thống kê và giới hạn thực tế. | Chèn phản ví dụ trước câu kết. |
 
-Các mẫu thực thi hiện tập trung vào nến, mức giá, FVG và tổng hợp khung. Lịch, đồng hồ, đường vốn và cột là chỉ dẫn sáng tạo cho chủ đề phù hợp, chưa có trong player. Không sao chép watermark, giọng, nhạc hoặc khung hình gốc.
+V1 có nến, mức giá, FVG và tổng hợp khung. V2 bổ sung lịch, đồng hồ, đường vốn, cột, thước so sánh và âm thanh. Không sao chép watermark, giọng, nhạc hoặc khung hình gốc.

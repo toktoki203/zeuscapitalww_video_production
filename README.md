@@ -1,5 +1,10 @@
 # ZeusCapitalww · Shorts Studio
 
+## V2 · Dựng video có tiếng
+
+[Xem cách dựng](v2/README.md) và [timeline 46,5 giây](v2/timeline.md). Ví dụ thắng 8 trên 10 lệnh vẫn lỗ dùng 10 cảnh, giọng theo từng câu, nhạc tự hạ dưới lời và SFX theo frame. Tệp âm thanh riêng nằm trong gói bàn giao.
+
+## V1 · Video nến
 Trong Codex, mở repo và nhập **$zeus-shorts Hỗ trợ bị xuyên thủng, đã gãy chưa? 30 giây**. Xem [hướng dẫn dựng](.agents/skills/zeus-shorts/SKILL.md), [phân tích video mẫu](reference.md) và [ví dụ](examples/support.md).
 
 Chạy thử offline bằng Python 3.9+ từ thư mục gốc
