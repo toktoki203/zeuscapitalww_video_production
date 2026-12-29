@@ -11,11 +11,12 @@ Mở http://localhost:8000/build/ để phát, tua và kiểm tra từng cue. Th
 
 CLI có mẫu hỗ trợ, kháng cự, phá đỉnh giả, FVG tăng và M5/H1. Với chủ đề khác hoặc yêu cầu riêng, dùng skill để viết JSON theo ví dụ rồi chạy `python studio.py --plan custom.json --out build`. CLI chỉ chọn mẫu theo từ khóa, không tự nghiên cứu hay suy diễn kết quả. Để căn theo giọng, sửa start/end theo giây trong từng beat và chạy lại --plan. Có thể truyền --timings timings.json chứa danh sách các cặp [start,end] liên tục theo từng câu, bắt đầu từ 0. Đặt điểm nhấn bằng anchor (tỉ lệ thời gian trong câu).
 
-Xuất MP4 bằng Python Playwright, Chromium và FFmpeg
+Xuất MP4 bằng Node 20+, Python và FFmpeg
 
-    pip install playwright
-    playwright install chromium
+    npm install --no-save @napi-rs/canvas
     python render.py build
     python render.py build --audio mix.wav
 
-Audio là bản phối hoàn chỉnh người dùng chuẩn bị. Dùng --chromium /đường/dẫn nếu có Chromium hệ thống. Chạy python test_studio.py để kiểm tra. Không kèm tài sản của video tham chiếu. Wordmark chữ dùng cho preview. Thay bằng brand kit đã duyệt khi làm bản phát hành.
+Audio là bản phối hoàn chỉnh người dùng chuẩn bị. Chạy python test_studio.py để kiểm tra. Không kèm tài sản của video tham chiếu. Wordmark chữ dùng cho preview. Thay bằng brand kit đã duyệt khi làm bản phát hành.
+
+[Tải HTML bằng nút Download raw file rồi mở trong trình duyệt](examples/support.html) để thử ngay. [Timeline JSON](examples/support.json) và [phân tích nhịp](reference.md) có thể xem trực tiếp trên GitHub. Ví dụ dài 24 giây. Cảnh đo chênh lệch bắt đầu sau khi giá đóng cửa đã được chỉ rõ.

@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+build/
+demo/
+upload/
+*.mp4
+*.wav
+.env*

@@ -1,0 +1,181 @@
+{
+  "description": "Hỗ trợ bị xuyên thủng, đã gãy chưa?",
+  "bars": [
+    [
+      110,
+      110.6,
+      107.5,
+      108
+    ],
+    [
+      108,
+      108.6,
+      104.5,
+      105
+    ],
+    [
+      105,
+      105.6,
+      101.5,
+      102
+    ],
+    [
+      102,
+      102.6,
+      99.5,
+      100
+    ],
+    [
+      100,
+      103.6,
+      99.5,
+      103
+    ],
+    [
+      103,
+      106.6,
+      102.5,
+      106
+    ],
+    [
+      106,
+      108.6,
+      105.5,
+      108
+    ],
+    [
+      108,
+      108.6,
+      104.5,
+      105
+    ],
+    [
+      105,
+      105.6,
+      102.5,
+      103
+    ],
+    [
+      103,
+      103.6,
+      100.5,
+      101
+    ],
+    [
+      101,
+      104.6,
+      100.5,
+      104
+    ],
+    [
+      104,
+      106.6,
+      103.5,
+      106
+    ],
+    [
+      106,
+      106.6,
+      102.5,
+      103
+    ],
+    [
+      103,
+      103.6,
+      101.5,
+      102
+    ],
+    [
+      102,
+      103,
+      97,
+      101.5
+    ]
+  ],
+  "beats": [
+    {
+      "start": 0,
+      "end": 3.826,
+      "title": "Thủng đáy rồi sao?",
+      "line": "Giá vừa xuyên vùng hỗ trợ. Vậy đã phá vùng chưa?",
+      "fx": "print",
+      "count": 15,
+      "anchor": 0,
+      "zone": [
+        99,
+        101
+      ],
+      "side": "low"
+    },
+    {
+      "start": 3.826,
+      "end": 8.0,
+      "title": "Nhìn lại vùng cũ",
+      "line": "Ở đây, giá từng phản ứng hai lần quanh vùng hỗ trợ.",
+      "fx": "zone",
+      "count": 15,
+      "anchor": 0.18,
+      "zone": [
+        99,
+        101
+      ],
+      "side": "low"
+    },
+    {
+      "start": 8.0,
+      "end": 11.826,
+      "title": "Râu nến vượt vùng",
+      "line": "Nhìn đầu râu nến cuối. Giá đã đi ra ngoài vùng.",
+      "fx": "wick",
+      "count": 15,
+      "anchor": 0.18,
+      "zone": [
+        99,
+        101
+      ],
+      "side": "low"
+    },
+    {
+      "start": 11.826,
+      "end": 14.609,
+      "title": "Nến đóng ở đâu?",
+      "line": "Nhưng nến lại đóng phía trên hỗ trợ.",
+      "fx": "close",
+      "count": 15,
+      "anchor": 0.18,
+      "zone": [
+        99,
+        101
+      ],
+      "side": "low"
+    },
+    {
+      "start": 14.609,
+      "end": 19.13,
+      "title": "Chưa đủ bằng chứng",
+      "line": "Chỉ nhìn râu nến thì chưa thể kết luận giá đã phá vùng.",
+      "fx": "measure",
+      "count": 15,
+      "anchor": 0.18,
+      "zone": [
+        99,
+        101
+      ],
+      "side": "low"
+    },
+    {
+      "start": 19.13,
+      "end": 24.0,
+      "title": "Quan sát tiếp",
+      "line": "Cũng chưa thể khẳng định đảo chiều. Hãy theo dõi phản ứng tiếp theo.",
+      "fx": "hold",
+      "count": 15,
+      "anchor": 0.18,
+      "zone": [
+        99,
+        101
+      ],
+      "side": "low"
+    }
+  ]
+}

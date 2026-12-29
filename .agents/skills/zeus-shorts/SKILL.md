@@ -1,0 +1,36 @@
+---
+name: zeus-shorts
+description: Turn a short Vietnamese trading brief into an original vertical lesson with a voice script, frame cues, animated OHLC chart, subtitles, sound direction and QA. Use for ZeusCapitalww, TikTok, Reels and Shorts.
+---
+
+# Từ một câu đến video dọc
+
+Chạy tại gốc repo. Khi chỉ nhận một câu, tự chọn góc kể dễ hiểu nhất, giữ nguyên các điều kiện được nêu. Mặc định 24–35 giây cho một ý. Nếu người dùng cho thời lượng khác, ưu tiên brief. Đọc reference.md và examples/support.json.
+
+## Biên tập
+
+1. Tóm tắt thành một câu hỏi và một điều người xem có thể tự quan sát. Chọn giữa hai cách mở màn, chẳng hạn đưa thẳng râu nến qua cản hoặc cho thấy hai nến cùng màu khác vị trí đóng. Dùng cách cần ít lời giải thích hơn.
+2. Viết hook 0–3s, bối cảnh, bằng chứng, điểm dễ hiểu sai, kết luận có điều kiện. Cắt câu nào chỉ lặp lại tiêu đề. Ví dụ “Râu vượt đỉnh. Thân đóng ở đâu?” Nhắc tên khái niệm sau khi đã cho thấy hình.
+3. Mỗi câu có một đối tượng chính. Tách thành hai beat nếu cần trỏ hai nơi. Trong 1–3 giây đầu phải thấy va chạm hoặc thay đổi cốt lõi. Nếu lời dài hãy thêm một diễn biến có ý nghĩa hoặc rút câu.
+4. Chọn mẫu bằng studio.py khi khớp hoàn toàn. Đọc lại kết quả và viết lại câu, dữ liệu, cue theo brief cụ thể. Nếu nhiều chủ đề, có số liệu riêng hoặc không có mẫu, tự viết plan.json theo schema mẫu rồi chạy --plan. Không để từ khóa quyết định thay nội dung. Nếu cần kiểu hình mới, triển khai đồng thời trong FX, check(), draw() và kiểm thử. Không dùng nến giả làm bằng chứng kết quả lịch sử.
+
+## Đạo diễn hình
+
+| Khi lời nhắc tới | FX | Thao tác và điểm dừng |
+|---|---|---|
+| Diễn biến | print | Tăng count, hiện đúng thứ tự. Giữ thân và râu đúng OHLC. |
+| Hỗ trợ, kháng cự | zone | Đặt zone=[đáy,đỉnh]. Quét 0,55s rồi nhấn các lần chạm. |
+| Quét đỉnh, đáy | wick | side=high hoặc low. Vòng sáng neo cực trị nến cuối. |
+| Đóng cửa | close | Chuyển sang mép thân C. Vẽ đường về trái, hiện số. |
+| FVG tăng | gap | Sau ba nến đóng, lấy đúng H1 của nến thứ nhất và L3 của nến thứ ba. |
+| Tổng hợp | fold | 12 M5 liên tục cùng giờ. Thu 1,05s. Sau đó dùng wick với side=both. |
+| So sánh râu và Close | measure | Kẻ ngoặc và đếm chênh lệch theo dữ liệu giá. |
+| Kết luận | hold | Giữ bằng chứng đủ đọc. Tránh kéo dài hai cảnh cùng hình. |
+
+Mỗi beat có start/end tính bằng giây, count là số nến đã biết, bars theo [O,H,L,C]. anchor = (thời điểm từ khóa − start)/(end − start), từ 0 tới 0,8. Nếu từ khóa quá muộn, chia lại câu. print bắt đầu từ đầu beat. Mốc trong guide là thời điểm bắt đầu hiệu ứng. Không vẽ trước diễn biến tương lai. Dùng mốc giá cố định giữa các cảnh so sánh. Khi minh họa nến chưa đóng phải có nhãn và dữ liệu tiến triển riêng.
+
+## Âm thanh và bàn giao
+
+Tạo voice.txt trước, đọc thử các thuật ngữ. Ưu tiên Vbee nếu khả dụng. Lấy mốc thật của từng câu và từ nhấn. Cập nhật anchor trong JSON, dùng --timings để căn lại. Phụ đề tô sáng theo tỉ lệ từ chỉ là ước tính. Nếu cần karaoke chính xác, thay bằng WordBoundary thực. guide.md chỉ dẫn SFX. Đặt tick lúc hiện nến, draw khi quét vùng, click khi khoanh, hạ nhạc dưới lời, để câu kết thoáng. Không mặc định mọi cue đều cần âm thanh. Tự phối audio được cấp phép trước khi truyền --audio. Khi thiếu voice, ghi rõ preview không tiếng.
+
+Chạy python test_studio.py, tạo preview, kiểm tra trên khung dọc thu nhỏ và khi tắt tiếng. Đối chiếu OHLC, nội dung nhãn, trục thời gian, số liệu và nguồn. Xem frame trước/trong/sau điểm nhấn, tránh che giá và giao diện TikTok. Dùng ffprobe kiểm tra stream, fps và độ dài. Nghe bản xuất khi có âm thanh. Bàn giao MP4 nếu đã render, plan, guide, SRT, lời, caption ngắn và các giới hạn. Chờ duyệt trước khi đăng.
