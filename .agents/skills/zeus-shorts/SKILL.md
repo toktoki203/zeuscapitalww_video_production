@@ -1,11 +1,11 @@
 ---
 name: zeus-shorts
-description: Turn a short Vietnamese trading brief into an original vertical lesson with a voice script, frame cues, animated OHLC chart, subtitles, sound direction and QA. Use for ZeusCapitalww, TikTok, Reels and Shorts.
+description: Turn a short Vietnamese or English trading brief into an original vertical lesson with a voice script, frame cues, animated OHLC chart, subtitles, sound direction and QA. Use for ZeusCapitalww, TikTok, Reels and Shorts.
 ---
 
 # Từ một câu đến video dọc
 
-Chạy tại gốc repo. Khi chỉ nhận một câu, tự chọn góc kể dễ hiểu nhất, giữ nguyên các điều kiện được nêu. Mặc định 24–35 giây cho một ý. Nếu người dùng cho thời lượng khác, ưu tiên brief. Đọc reference.md và examples/support.json.
+Chạy tại gốc repo. Khi chỉ nhận một câu, tự chọn góc kể dễ hiểu nhất, giữ nguyên các điều kiện được nêu. Đọc GUIDELINES.md ở gốc repo để chọn kênh, ngôn ngữ, nguồn asset và kiểm tra trước khi xuất. Mặc định 30–60 giây cho clip thu hút một ý. Nếu người dùng cho thời lượng khác, ưu tiên brief. Đọc reference.md và examples/support.json.
 
 ## Biên tập
 
