@@ -1,3 +1,5 @@
+Khi điều phối hằng ngày, chọn idea, xử lý backlog hoặc báo cáo cuối ngày, đọc DAILY_OPS.md và GUIDELINES.md. Khôi phục sổ trước khi làm và xác minh từng đầu ra trước khi báo cáo.
+
 Đọc GUIDELINES.md trước khi chọn kênh, viết brief, dựng hình hoặc duyệt xuất. Áp dụng quy tắc tách thương hiệu, kiểm tra nguồn asset và rà soát social ở đó.
 
 Khi người dùng gửi mô tả ngắn cho video trading, áp dụng .agents/skills/zeus-shorts/SKILL.md. Đọc reference.md khi chọn nhịp. Tự soạn lời theo ngôn ngữ kênh (mặc định Việt) và tạo timeline theo ý của brief. Lưu từng tập vào thư mục riêng. Phân biệt storyboard, preview và bản đã duyệt. Ngoại trừ ảnh bìa đã duyệt tại thumbnails/reference.webp, không đưa tệp tham chiếu, tài sản riêng hay khóa dịch vụ vào git. Không tự đăng mạng xã hội.
