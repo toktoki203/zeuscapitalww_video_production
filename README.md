@@ -1,5 +1,7 @@
 # ZeusCapitalww · Shorts Studio
 
+[Bắt đầu tại đây · Định hướng kênh, kho asset Drive, mẫu brief và checklist xuất bản](GUIDELINES.md)
+
 [Thumbnail dọc · Mẫu chuẩn, prompt và cách kiểm tra vùng an toàn](thumbnails/README.md)
 
 ## V2.1 · Zeus và hai cách kể mới
