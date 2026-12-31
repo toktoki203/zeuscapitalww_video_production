@@ -44,3 +44,7 @@ Xem v2/README.md và v2/timeline.md. Tạo thư mục riêng, lấy bản đọc
 ## V2.1 · Lịch, quyết định và nhân vật
 
 Chạy python v2/route.py "mô tả" trước khi viết. Dùng kết quả làm gợi ý, soạn lời và dữ liệu riêng cho tập. Không lấy số trong video mẫu làm bằng chứng. Với bài theo thứ, kiểm tra ngày giao dịch, cỡ mẫu, phiên và phản ví dụ. Với bài tâm lý giữ nguyên chart lúc cập nhật tài khoản, tách lãi lỗ chưa chốt và đã chốt. Chỉ thêm Zeus khi có vùng riêng. Đọc quy ước actors và kiểm tra PNG trong v2/README.md.
+
+## Thumbnail dọc ZeusCapitalww
+
+Khi làm bìa 9:16, đọc thumbnails/README.md và dùng thumbnails/reference.webp làm mẫu phong cách. Căn lại theo vùng an toàn, kiểm tra bằng thumbnails/check.html và xem trước trên nền tảng đích. Giữ nguyên ảnh mẫu đã duyệt.

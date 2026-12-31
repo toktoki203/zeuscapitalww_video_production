@@ -1,5 +1,7 @@
 # ZeusCapitalww · Shorts Studio
 
+[Thumbnail dọc · Mẫu chuẩn, prompt và cách kiểm tra vùng an toàn](thumbnails/README.md)
+
 ## V2.1 · Zeus và hai cách kể mới
 
 Chạy `python v2/route.py "Vì sao càng gỡ lỗ càng mất nhiều?"` để gợi ý cảnh và vai Zeus. [Hướng dẫn, mốc tham chiếu và cách nạp PNG](v2/README.md#v21).

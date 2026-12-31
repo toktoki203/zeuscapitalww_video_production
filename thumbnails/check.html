@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZeusCapitalww · Kiểm tra bìa</title>
+<style>
+body{background:#101012;color:white;font:16px system-ui;text-align:center;margin:16px}
+h1{font-size:21px;color:#ffcd40}label,button,select{display:inline-block;margin:6px;padding:6px}
+main{width:min(360px,92vw);aspect-ratio:9/16;margin:14px auto;position:relative;overflow:hidden;background:#222}
+img{width:100%;height:auto;position:absolute;left:0;top:50%;transform:translateY(-50%)}
+aside{position:absolute;inset:24% 22% 35% 10%;outline:1px dashed #61ffcd;box-shadow:0 0 0 1000px #e4204059}
+p{color:#ccc;font-size:14px}input{max-width:80vw}
+</style>
+<h1>⚡ ZEUSCAPITALWW · Kiểm tra bìa</h1>
+<input type="file" accept="image/png,image/jpeg,image/webp" aria-label="Chọn ảnh">
+<button type="button">Ảnh mẫu</button><br>
+<select aria-label="Cắt giữa"><option>9:16</option><option>3:4</option><option>1:1</option></select>
+<label><input type="checkbox" checked> Vùng che</label>
+<label><input type="checkbox"> 180 px</label>
+<p role="status"></p>
+<main><img alt="Bìa đang kiểm tra"><aside></aside></main>
+<p>Giữ chữ, mặt và điểm chính trong khung xanh. Vùng đỏ là dự phòng. Kiểm tra bằng mắt trên ứng dụng trước khi đăng.</p>
+<script>
+const [file,mask,small]=document.querySelectorAll('input')
+const get=s=>document.querySelector(s)
+const photo=get('img'),frame=get('main'),crop=get('select'),zone=get('aside'),note=get('p')
+function update(){
+ const ratio=[1,4/3,16/9][crop.selectedIndex]
+ frame.style.aspectRatio=crop.value.replace(':','/')
+ frame.style.width=small.checked?'180px':''
+ zone.hidden=!mask.checked
+ zone.style.top=(50-26*ratio)+'%'
+ zone.style.bottom=(50-15*ratio)+'%'
+}
+let url
+function show(f){
+ if(url)URL.revokeObjectURL(url)
+ url=f?URL.createObjectURL(f):null
+ photo.src=url||'reference.webp'
+}
+photo.onload=()=>{
+ const w=photo.naturalWidth,h=photo.naturalHeight
+ const valid=Math.abs(w/h-9/16)<0.001
+ note.textContent=w+' × '+h+(valid?' · Cắt giữa '+crop.value:' · Cần xuất lại đúng 9:16 để kiểm tra')
+ frame.hidden=!valid
+}
+photo.onerror=()=>{frame.hidden=true;note.textContent='Không đọc được ảnh. Hãy chọn lại.'}
+file.onchange=()=>show(file.files[0])
+get('button').onclick=()=>{file.value='';show()}
+crop.onchange=()=>{update();if(!frame.hidden)photo.onload()}
+mask.onchange=small.onchange=update
+update();show()
+</script></html>
