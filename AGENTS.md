@@ -1,3 +1,5 @@
+Với mọi video, đọc reference.md trước khi viết lời. Chạy python v2/route.py "brief" và dùng edit_map để lập bảng cảnh riêng theo reference.md. Các beat là gợi ý biên tập, không truyền trực tiếp thành fx. Ghi ID nguồn, giây mẫu và ít nhất hai liên hệ với cảnh mới. Đối chiếu gốc khi truy cập được. Phân biệt ghi chú cũ với đoạn thực xem. Chưa đối chiếu preview với bảng cảnh thì chưa đánh READY. Đưa bằng chứng vào báo cáo.
+
 Khi điều phối hằng ngày, chọn idea, xử lý backlog hoặc báo cáo cuối ngày, đọc DAILY_OPS.md và GUIDELINES.md. Khôi phục sổ trước khi làm và xác minh từng đầu ra trước khi báo cáo.
 
 Đọc GUIDELINES.md trước khi chọn kênh, viết brief, dựng hình hoặc duyệt xuất. Áp dụng quy tắc tách thương hiệu, kiểm tra nguồn asset và rà soát social ở đó.
