@@ -70,7 +70,7 @@ Mẫu chỉ dùng week, ledger và end có Zeus cho phép 1–10 kết quả ngu
 | Determined_Pose | Cảnh báo ở risk hoặc compare |
 | Hero_ArmsCrossed | Chốt bài ở end |
 | Welcome_Wave | Lời chào ngắn ở end |
-| Holding_BTC | Chỉ dùng khi bài nói về Bitcoin |
+| Holding_BTC | Loại khỏi social Zeus theo [định hướng kênh](../GUIDELINES.md) |
 | Thumbs_Up | Xác nhận bước học ở end, tránh gợi ý mua |
 
 Giữ nguyên khuôn mặt và tỷ lệ. Tối đa hai lần xuất hiện theo hướng dẫn biên tập. Không dùng ảnh mẫu trên TikTok. Bản branded dùng compare và end. Hai cảnh week và ledger được kiểm tra riêng, không chèn lịch thứ vào bài theo tháng.
