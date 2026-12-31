@@ -24,3 +24,8 @@ Dùng giờ Việt Nam. Mỗi phiên phải tạo hoặc hoàn thiện sản ph�
 Ghi số thực theo ngày, kênh, ngôn ngữ, nguồn và kỳ đo. Reach → click bio → join Telegram. Tính click/reach và join/click khi cùng phạm vi và mẫu số dương. Thiếu ghi N/A, không suy ra số 0. Không quy click tài khoản cho từng bài. Theo dõi số người trả lời và tỷ lệ đúng trên câu hỏi mới. Ghi giả thuyết ngày mai và điều kiện đánh giá.
 
 Lưu sổ, đọc lại link, chuyển việc dở sang kỳ sau. Chỉ trả một bản tin tiếng Việt tối đa 180 từ gồm ngày, việc xong kèm link, từng kênh đã đăng / đã hẹn / chờ duyệt, phễu và học tập, một kết luận có căn cứ, ưu tiên mai và duy nhất quyết định cần chủ kênh nếu có. Không yêu cầu người dùng tự làm việc có thể thực hiện được.
+
+## Đối chiếu video mẫu
+
+Với mọi video, đọc reference.md trước khi viết lời. Chạy python v2/route.py "brief" và dùng edit_map để lập bảng cảnh riêng theo reference.md. Các beat là gợi ý biên tập, không truyền trực tiếp thành fx. Ghi ID nguồn, giây mẫu và ít nhất hai liên hệ với cảnh mới. Đối chiếu gốc khi truy cập được. Phân biệt ghi chú cũ với đoạn thực xem. Chưa đối chiếu preview với bảng cảnh thì chưa đánh READY. Đưa bằng chứng vào báo cáo.
+
